@@ -41,7 +41,7 @@ calculators and Bangla text conversion. → [codersly.com/tools](https://codersl
 ---
 
 ## 📒 HisabUp: run your shop's accounts from your phone or computer
-🌐 **[hisabup.com](https://hisabup.com)** · Web app: [hisabup.com/app](https://hisabup.com/app/) 📱 [Android app on Google Play](https://play.google.com/store/apps/details?id=com.hisabup.app)
+🌐 **[hisabup.com](https://hisabup.com)** · Web app: [hisabup.com/app](https://hisabup.com/app/) · 📱 Android app: coming soon
 
 HisabUp is a simple accounting app for small shop owners. It brings billing, stock, cash book and
 customer credit into one place, in the user's own language and currency. It works in any browser,
